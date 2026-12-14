@@ -1,0 +1,106 @@
+body {
+    background-color: #fffaf5;
+    color: #444;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #f3e5ed;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #a66b8b;
+}
+
+nav a {
+    color: #444;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #a66b8b;
+}
+
+#home {
+    background-color: #f8eaf0;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#home img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#home a {
+    background-color: #a66b8b;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+#about,
+#skills,
+#projects,
+#contact {
+    padding: 30px 8%;
+}
+
+h2 {
+    color: #a66b8b;
+}
+
+.project {
+    background-color: #f3e5ed;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+input,
+textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    background-color: #a66b8b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+footer {
+    background-color: #f3e5ed;
+    padding: 15px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+
+    header,
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
